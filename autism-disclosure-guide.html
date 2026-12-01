@@ -1,0 +1,2409 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>הדרך שלנו יחד | מדריך אינטראקטיבי להורים: איך משתפים את הילד באבחנת האוטיזם</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;500;600;700&family=Heebo:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-paper: #FAF7F2;
+      --bg-card: #FFFFFF;
+      --bg-soft: #F3EFE7;
+      --ink-primary: #1E293B;
+      --ink-secondary: #475569;
+      --ink-muted: #64748B;
+
+      --sage: #2D6A5F;
+      --sage-dark: #214F47;
+      --sage-light: #E8F3F0;
+      --sage-border: #BFE0D7;
+
+      --terracotta: #C2653E;
+      --terracotta-light: #FDF0E9;
+      --terracotta-border: #F2C9B6;
+
+      --plum: #5C4B8A;
+      --plum-light: #F3F0FA;
+      --plum-border: #D6CCF0;
+
+      --amber: #B47B2B;
+      --amber-light: #FEF7E6;
+      --amber-border: #F3DB9E;
+
+      --radius-lg: 22px;
+      --radius-md: 14px;
+      --radius-sm: 10px;
+      --shadow-sm: 0 2px 10px rgba(30, 41, 59, 0.05);
+      --shadow-md: 0 10px 30px rgba(30, 41, 59, 0.08);
+      --transition: 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--bg-paper);
+      color: var(--ink-primary);
+      font-family: 'Assistant', sans-serif;
+      font-size: 18px;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: 'Heebo', sans-serif;
+      margin-top: 0;
+      line-height: 1.3;
+      color: var(--ink-primary);
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font-family: 'Assistant', sans-serif;
+      cursor: pointer;
+    }
+
+    /* Progress bar */
+    .scroll-progress {
+      position: fixed;
+      top: 0;
+      right: 0;
+      left: 0;
+      height: 4px;
+      background: rgba(45, 106, 95, 0.12);
+      z-index: 1000;
+    }
+
+    .scroll-progress-bar {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--sage), var(--terracotta));
+      transition: width 0.1s linear;
+    }
+
+    /* Sticky Top Nav */
+    .top-nav {
+      position: sticky;
+      top: 0;
+      z-index: 900;
+      background: rgba(250, 247, 242, 0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(30, 41, 59, 0.08);
+    }
+
+    .top-nav-inner {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 12px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-family: 'Heebo', sans-serif;
+      font-weight: 700;
+      font-size: 19px;
+      color: var(--sage-dark);
+    }
+
+    .brand-dot {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--sage), var(--terracotta));
+      display: inline-block;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .nav-links a {
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--ink-secondary);
+      padding: 6px 12px;
+      border-radius: 999px;
+      transition: var(--transition);
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      background: var(--sage-light);
+      color: var(--sage-dark);
+    }
+
+    .nav-cta {
+      background: var(--sage);
+      color: #FFFFFF !important;
+      padding: 8px 16px !important;
+      box-shadow: 0 3px 10px rgba(45, 106, 95, 0.2);
+    }
+
+    .nav-cta:hover {
+      background: var(--sage-dark) !important;
+      transform: translateY(-1px);
+    }
+
+    /* Container & Sections */
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    section {
+      padding: 72px 0;
+      scroll-margin-top: 72px;
+    }
+
+    .section-header {
+      max-width: 780px;
+      margin-bottom: 38px;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: 'Heebo', sans-serif;
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      padding: 5px 14px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+    .eyebrow.sage { background: var(--sage-light); color: var(--sage-dark); }
+    .eyebrow.terracotta { background: var(--terracotta-light); color: var(--terracotta); }
+    .eyebrow.plum { background: var(--plum-light); color: var(--plum); }
+    .eyebrow.amber { background: var(--amber-light); color: var(--amber); }
+
+    .section-title {
+      font-size: clamp(28px, 3.6vw, 38px);
+      font-weight: 800;
+      margin-bottom: 12px;
+    }
+
+    .section-lead {
+      font-size: 19px;
+      color: var(--ink-secondary);
+      margin: 0;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 64px 0 56px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 44px;
+      align-items: center;
+    }
+
+    .hero h1 {
+      font-size: clamp(34px, 4.6vw, 50px);
+      font-weight: 800;
+      color: var(--ink-primary);
+      margin-bottom: 18px;
+      line-height: 1.18;
+    }
+
+    .hero h1 .highlight {
+      color: var(--sage);
+      position: relative;
+      display: inline-block;
+    }
+
+    .hero h1 .highlight::after {
+      content: "";
+      position: absolute;
+      right: 0;
+      left: 0;
+      bottom: 4px;
+      height: 10px;
+      background: rgba(194, 101, 62, 0.18);
+      z-index: -1;
+      border-radius: 4px;
+    }
+
+    .hero-subtitle {
+      font-size: 20px;
+      color: var(--ink-secondary);
+      margin-bottom: 28px;
+      max-width: 620px;
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-bottom: 30px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 24px;
+      border-radius: 999px;
+      font-size: 17px;
+      font-weight: 700;
+      border: none;
+      transition: var(--transition);
+    }
+
+    .btn-primary {
+      background: var(--sage);
+      color: #FFFFFF;
+      box-shadow: 0 8px 20px rgba(45, 106, 95, 0.22);
+    }
+
+    .btn-primary:hover {
+      background: var(--sage-dark);
+      transform: translateY(-2px);
+    }
+
+    .btn-secondary {
+      background: #FFFFFF;
+      color: var(--ink-primary);
+      border: 1.5px solid rgba(30, 41, 59, 0.16);
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--sage);
+      color: var(--sage-dark);
+      background: var(--sage-light);
+    }
+
+    .hero-badges {
+      display: flex;
+      gap: 18px;
+      flex-wrap: wrap;
+      font-size: 15px;
+      color: var(--ink-muted);
+    }
+
+    .hero-badges span {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .hero-illustration {
+      background: linear-gradient(155deg, #FFFFFF 0%, #F1ECE3 100%);
+      border: 1px solid rgba(30, 41, 59, 0.08);
+      border-radius: 28px;
+      padding: 28px;
+      box-shadow: var(--shadow-md);
+      text-align: center;
+      position: relative;
+    }
+
+    .hero-quote-pill {
+      margin-top: 14px;
+      background: var(--bg-paper);
+      border-radius: 14px;
+      padding: 12px 16px;
+      font-size: 15px;
+      color: var(--ink-secondary);
+      border: 1px dashed rgba(45, 106, 95, 0.35);
+    }
+
+    /* Section 1: Parent Validation */
+    .validation-band {
+      background: linear-gradient(180deg, #FBF4EE 0%, #FAF7F2 100%);
+      border-top: 1px solid rgba(194, 101, 62, 0.12);
+      border-bottom: 1px solid rgba(194, 101, 62, 0.12);
+    }
+
+    .emotion-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      margin-bottom: 24px;
+    }
+
+    .emotion-btn {
+      text-align: right;
+      background: #FFFFFF;
+      border: 2px solid transparent;
+      border-radius: var(--radius-md);
+      padding: 18px 20px;
+      box-shadow: var(--shadow-sm);
+      transition: var(--transition);
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .emotion-btn:hover {
+      transform: translateY(-2px);
+      border-color: var(--terracotta-border);
+    }
+
+    .emotion-btn.active {
+      border-color: var(--terracotta);
+      background: var(--terracotta-light);
+      box-shadow: 0 8px 22px rgba(194, 101, 62, 0.14);
+    }
+
+    .emotion-title {
+      font-family: 'Heebo', sans-serif;
+      font-weight: 700;
+      font-size: 18px;
+      color: var(--ink-primary);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .emotion-sub {
+      font-size: 15px;
+      color: var(--ink-secondary);
+    }
+
+    .validation-response {
+      background: #FFFFFF;
+      border-radius: var(--radius-lg);
+      padding: 28px 32px;
+      border-right: 6px solid var(--terracotta);
+      box-shadow: var(--shadow-md);
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 24px;
+      align-items: center;
+    }
+
+    .validation-response h3 {
+      color: var(--terracotta);
+      font-size: 22px;
+      margin-bottom: 10px;
+    }
+
+    .validation-response p {
+      margin: 0 0 10px;
+      color: var(--ink-primary);
+    }
+
+    .validation-tip {
+      background: var(--bg-soft);
+      padding: 14px 18px;
+      border-radius: var(--radius-sm);
+      font-size: 16px;
+      color: var(--ink-secondary);
+      margin-top: 12px;
+    }
+
+    .parent-anchor-box {
+      margin-top: 28px;
+      background: #FFFFFF;
+      border-radius: var(--radius-md);
+      padding: 20px 26px;
+      border: 1px solid rgba(30, 41, 59, 0.08);
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+    }
+
+    .anchor-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: var(--sage-light);
+      color: var(--sage);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      font-size: 22px;
+    }
+
+    /* Section 2: Why Not Keep It a Secret */
+    .contrast-toggle-wrap {
+      background: #FFFFFF;
+      border-radius: var(--radius-lg);
+      padding: 28px;
+      box-shadow: var(--shadow-md);
+      margin-bottom: 34px;
+      border: 1px solid rgba(30, 41, 59, 0.07);
+    }
+
+    .contrast-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-bottom: 22px;
+    }
+
+    .toggle-pills {
+      display: inline-flex;
+      background: var(--bg-soft);
+      padding: 5px;
+      border-radius: 999px;
+      gap: 4px;
+    }
+
+    .toggle-pill {
+      border: none;
+      background: transparent;
+      padding: 9px 18px;
+      border-radius: 999px;
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--ink-secondary);
+      transition: var(--transition);
+    }
+
+    .toggle-pill.active[data-mode="secret"] {
+      background: #FFFFFF;
+      color: var(--terracotta);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .toggle-pill.active[data-mode="open"] {
+      background: var(--sage);
+      color: #FFFFFF;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .contrast-panel {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+
+    .contrast-card {
+      border-radius: var(--radius-md);
+      padding: 22px;
+      transition: var(--transition);
+    }
+
+    .contrast-card.secret-view {
+      background: #FDF4F0;
+      border: 1px solid var(--terracotta-border);
+    }
+
+    .contrast-card.open-view {
+      background: var(--sage-light);
+      border: 1px solid var(--sage-border);
+    }
+
+    .contrast-card h4 {
+      font-size: 19px;
+      margin-bottom: 8px;
+    }
+
+    .pillars-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 18px;
+    }
+
+    .pillar-card {
+      background: #FFFFFF;
+      border-radius: var(--radius-md);
+      padding: 24px;
+      border: 1px solid rgba(30, 41, 59, 0.07);
+      box-shadow: var(--shadow-sm);
+      transition: var(--transition);
+    }
+
+    .pillar-card:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .pillar-num {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: var(--plum-light);
+      color: var(--plum);
+      font-family: 'Heebo', sans-serif;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 12px;
+    }
+
+    .pillar-card h3 {
+      font-size: 20px;
+      margin-bottom: 8px;
+    }
+
+    .pillar-card p {
+      margin: 0;
+      color: var(--ink-secondary);
+      font-size: 16.5px;
+    }
+
+    .every-age-banner {
+      margin-top: 28px;
+      background: linear-gradient(135deg, var(--plum-light), #FFFFFF);
+      border: 1.5px solid var(--plum-border);
+      border-radius: var(--radius-lg);
+      padding: 24px 28px;
+      display: flex;
+      gap: 18px;
+      align-items: flex-start;
+    }
+
+    /* Section 3: Interactive Mapping Studio */
+    .mapping-section {
+      background: linear-gradient(180deg, #EFF5F3 0%, #FAF7F2 100%);
+      border-top: 1px solid rgba(45, 106, 95, 0.14);
+      border-bottom: 1px solid rgba(45, 106, 95, 0.14);
+    }
+
+    .mapping-workspace {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 28px;
+      align-items: start;
+    }
+
+    .mapping-controls-card,
+    .mapping-output-card {
+      background: #FFFFFF;
+      border-radius: var(--radius-lg);
+      padding: 28px;
+      box-shadow: var(--shadow-md);
+      border: 1px solid rgba(30, 41, 59, 0.08);
+    }
+
+    .mapping-output-card {
+      position: sticky;
+      top: 86px;
+      border-top: 6px solid var(--sage);
+    }
+
+    .profile-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      margin-bottom: 20px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid rgba(30, 41, 59, 0.08);
+    }
+
+    .field-group label {
+      display: block;
+      font-family: 'Heebo', sans-serif;
+      font-weight: 700;
+      font-size: 15px;
+      margin-bottom: 6px;
+      color: var(--ink-primary);
+    }
+
+    .text-input {
+      width: 100%;
+      padding: 10px 14px;
+      border: 1.5px solid rgba(30, 41, 59, 0.16);
+      border-radius: var(--radius-sm);
+      font-family: 'Assistant', sans-serif;
+      font-size: 16px;
+      color: var(--ink-primary);
+      background: #FAF9F7;
+      transition: var(--transition);
+    }
+
+    .text-input:focus {
+      outline: none;
+      border-color: var(--sage);
+      background: #FFFFFF;
+      box-shadow: 0 0 0 3px rgba(45, 106, 95, 0.14);
+    }
+
+    .seg-control {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .seg-btn {
+      flex: 1;
+      min-width: 75px;
+      padding: 9px 10px;
+      border-radius: var(--radius-sm);
+      border: 1.5px solid rgba(30, 41, 59, 0.14);
+      background: #FAF9F7;
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--ink-secondary);
+      transition: var(--transition);
+    }
+
+    .seg-btn.active {
+      background: var(--sage);
+      color: #FFFFFF;
+      border-color: var(--sage);
+    }
+
+    .map-domain {
+      margin-bottom: 24px;
+      padding-bottom: 22px;
+      border-bottom: 1px solid rgba(30, 41, 59, 0.08);
+    }
+
+    .map-domain:last-of-type {
+      margin-bottom: 8px;
+      padding-bottom: 0;
+      border-bottom: none;
+    }
+
+    .domain-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 6px;
+    }
+
+    .domain-title {
+      font-family: 'Heebo', sans-serif;
+      font-weight: 700;
+      font-size: 18px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .domain-hint {
+      font-size: 14.5px;
+      color: var(--ink-muted);
+      margin-bottom: 12px;
+    }
+
+    .chips-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+
+    .trait-chip {
+      border: 1.5px solid rgba(30, 41, 59, 0.14);
+      background: #FAF9F7;
+      color: var(--ink-primary);
+      padding: 7px 14px;
+      border-radius: 999px;
+      font-size: 15px;
+      font-weight: 600;
+      transition: var(--transition);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .trait-chip:hover {
+      border-color: var(--sage);
+      background: var(--sage-light);
+    }
+
+    .trait-chip.selected[data-cat="strengths"] {
+      background: var(--sage);
+      color: #FFFFFF;
+      border-color: var(--sage);
+    }
+
+    .trait-chip.selected[data-cat="sensory"] {
+      background: var(--plum);
+      color: #FFFFFF;
+      border-color: var(--plum);
+    }
+
+    .trait-chip.selected[data-cat="social"] {
+      background: var(--amber);
+      color: #FFFFFF;
+      border-color: var(--amber);
+    }
+
+    .trait-chip.selected[data-cat="supports"] {
+      background: var(--terracotta);
+      color: #FFFFFF;
+      border-color: var(--terracotta);
+    }
+
+    .custom-add-row {
+      display: flex;
+      gap: 8px;
+      margin-top: 8px;
+    }
+
+    .btn-small {
+      padding: 8px 14px;
+      border-radius: var(--radius-sm);
+      border: none;
+      background: var(--bg-soft);
+      color: var(--ink-primary);
+      font-weight: 700;
+      font-size: 14.5px;
+      white-space: nowrap;
+      transition: var(--transition);
+    }
+
+    .btn-small:hover {
+      background: var(--sage-light);
+      color: var(--sage-dark);
+    }
+
+    /* Live Output Box */
+    .output-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .output-badge {
+      background: var(--sage-light);
+      color: var(--sage-dark);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 13.5px;
+      font-weight: 700;
+    }
+
+    .script-box {
+      background: #FAF7F2;
+      border: 1px solid rgba(30, 41, 59, 0.1);
+      border-radius: var(--radius-md);
+      padding: 20px;
+      font-size: 16.5px;
+      line-height: 1.75;
+      color: var(--ink-primary);
+      max-height: 520px;
+      overflow-y: auto;
+    }
+
+    .script-block {
+      margin-bottom: 16px;
+      padding-bottom: 14px;
+      border-bottom: 1px dashed rgba(30, 41, 59, 0.12);
+    }
+
+    .script-block:last-child {
+      margin-bottom: 0;
+      padding-bottom: 0;
+      border-bottom: none;
+    }
+
+    .script-label {
+      font-family: 'Heebo', sans-serif;
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--sage-dark);
+      margin-bottom: 4px;
+      display: block;
+    }
+
+    .output-actions {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 16px;
+    }
+
+    .output-actions .btn {
+      padding: 10px 16px;
+      font-size: 15px;
+      flex: 1;
+    }
+
+    .copy-feedback {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--sage);
+      margin-top: 8px;
+      min-height: 22px;
+      text-align: center;
+    }
+
+    /* Section 4: Setting & Conversation Flow */
+    .setting-grid {
+      display: grid;
+      grid-template-columns: 0.95fr 1.05fr;
+      gap: 28px;
+      margin-bottom: 40px;
+    }
+
+    .checklist-card {
+      background: #FFFFFF;
+      border-radius: var(--radius-lg);
+      padding: 26px;
+      box-shadow: var(--shadow-sm);
+      border: 1px solid rgba(30, 41, 59, 0.08);
+    }
+
+    .check-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 12px 14px;
+      border-radius: var(--radius-sm);
+      margin-bottom: 10px;
+      background: #FAF9F7;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .check-item:hover {
+      background: var(--sage-light);
+    }
+
+    .check-item.checked {
+      background: var(--sage-light);
+      border-color: var(--sage-border);
+    }
+
+    .check-box {
+      width: 24px;
+      height: 24px;
+      border-radius: 7px;
+      border: 2px solid var(--sage);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 2px;
+      background: #FFFFFF;
+      color: #FFFFFF;
+      font-weight: 800;
+      font-size: 14px;
+      transition: var(--transition);
+    }
+
+    .check-item.checked .check-box {
+      background: var(--sage);
+    }
+
+    .steps-timeline {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .step-card {
+      background: #FFFFFF;
+      border-radius: var(--radius-md);
+      padding: 20px 22px;
+      box-shadow: var(--shadow-sm);
+      border: 1px solid rgba(30, 41, 59, 0.08);
+      border-right: 5px solid var(--sage);
+    }
+
+    .step-card h4 {
+      font-size: 19px;
+      margin-bottom: 6px;
+      color: var(--sage-dark);
+    }
+
+    .step-card p {
+      margin: 0;
+      color: var(--ink-secondary);
+      font-size: 16px;
+    }
+
+    .step-example {
+      margin-top: 10px;
+      background: var(--bg-paper);
+      padding: 10px 14px;
+      border-radius: 8px;
+      font-size: 15.5px;
+      color: var(--ink-primary);
+      border-right: 3px solid var(--amber);
+    }
+
+    /* Age Tabs & Do/Don't */
+    .age-tabs-card {
+      background: #FFFFFF;
+      border-radius: var(--radius-lg);
+      padding: 28px;
+      box-shadow: var(--shadow-md);
+      border: 1px solid rgba(30, 41, 59, 0.08);
+      margin-bottom: 28px;
+    }
+
+    .tab-bar {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 22px;
+      border-bottom: 2px solid var(--bg-soft);
+      padding-bottom: 12px;
+    }
+
+    .tab-btn {
+      border: none;
+      background: var(--bg-soft);
+      color: var(--ink-secondary);
+      padding: 10px 20px;
+      border-radius: 999px;
+      font-size: 16px;
+      font-weight: 700;
+      transition: var(--transition);
+    }
+
+    .tab-btn.active {
+      background: var(--plum);
+      color: #FFFFFF;
+    }
+
+    .age-tab-panel {
+      display: none;
+    }
+
+    .age-tab-panel.active {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 22px;
+    }
+
+    .dialogue-sample {
+      background: var(--plum-light);
+      border-radius: var(--radius-md);
+      padding: 20px;
+      border-right: 4px solid var(--plum);
+    }
+
+    .dodont-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+
+    .dodont-card {
+      background: #FFFFFF;
+      border-radius: var(--radius-md);
+      padding: 22px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .dodont-card.do {
+      border-top: 5px solid var(--sage);
+    }
+
+    .dodont-card.dont {
+      border-top: 5px solid var(--terracotta);
+    }
+
+    .dodont-card ul {
+      margin: 12px 0 0;
+      padding-right: 20px;
+    }
+
+    .dodont-card li {
+      margin-bottom: 8px;
+      color: var(--ink-secondary);
+    }
+
+    /* Section 5: Possible Child Reactions */
+    .reactions-band {
+      background: linear-gradient(180deg, #F5F2FA 0%, #FAF7F2 100%);
+      border-top: 1px solid rgba(92, 75, 138, 0.12);
+    }
+
+    .reactions-layout {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 24px;
+      align-items: start;
+    }
+
+    .reaction-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .reaction-btn {
+      text-align: right;
+      background: #FFFFFF;
+      border: 2px solid transparent;
+      border-radius: var(--radius-md);
+      padding: 15px 18px;
+      box-shadow: var(--shadow-sm);
+      transition: var(--transition);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .reaction-btn:hover {
+      border-color: var(--plum-border);
+      transform: translateX(-3px);
+    }
+
+    .reaction-btn.active {
+      background: var(--plum);
+      color: #FFFFFF;
+      box-shadow: 0 8px 20px rgba(92, 75, 138, 0.25);
+    }
+
+    .reaction-btn strong {
+      display: block;
+      font-family: 'Heebo', sans-serif;
+      font-size: 17px;
+    }
+
+    .reaction-btn span {
+      font-size: 14.5px;
+      opacity: 0.85;
+    }
+
+    .reaction-detail-card {
+      background: #FFFFFF;
+      border-radius: var(--radius-lg);
+      padding: 30px;
+      box-shadow: var(--shadow-md);
+      border: 1px solid var(--plum-border);
+    }
+
+    .reaction-detail-card h3 {
+      color: var(--plum);
+      font-size: 24px;
+      margin-bottom: 16px;
+    }
+
+    .reaction-subblock {
+      margin-bottom: 18px;
+      padding: 16px 18px;
+      border-radius: var(--radius-sm);
+    }
+
+    .reaction-subblock.inside {
+      background: #F8F7FC;
+      border-right: 4px solid var(--plum);
+    }
+
+    .reaction-subblock.say {
+      background: var(--sage-light);
+      border-right: 4px solid var(--sage);
+    }
+
+    .reaction-subblock.avoid {
+      background: var(--terracotta-light);
+      border-right: 4px solid var(--terracotta);
+    }
+
+    .reaction-subblock h4 {
+      font-size: 16px;
+      margin-bottom: 6px;
+    }
+
+    .reaction-subblock p {
+      margin: 0;
+      font-size: 16.5px;
+    }
+
+    /* Section 6: Ongoing Journey & Footer */
+    .journey-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+      margin-bottom: 36px;
+    }
+
+    .journey-card {
+      background: #FFFFFF;
+      border-radius: var(--radius-md);
+      padding: 22px;
+      box-shadow: var(--shadow-sm);
+      border-bottom: 4px solid var(--sage);
+    }
+
+    .journey-card .j-icon {
+      font-size: 28px;
+      margin-bottom: 10px;
+      display: block;
+    }
+
+    .closing-card {
+      background: linear-gradient(135deg, #2D6A5F 0%, #204E46 100%);
+      color: #FFFFFF;
+      border-radius: 26px;
+      padding: 38px 40px;
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 28px;
+      align-items: center;
+      box-shadow: var(--shadow-md);
+    }
+
+    .closing-card h2,
+    .closing-card p {
+      color: #FFFFFF;
+    }
+
+    .closing-card p {
+      opacity: 0.92;
+      font-size: 18.5px;
+    }
+
+    footer {
+      padding: 32px 24px;
+      text-align: center;
+      color: var(--ink-muted);
+      font-size: 15px;
+      border-top: 1px solid rgba(30, 41, 59, 0.08);
+    }
+
+    /* Responsive */
+    @media (max-width: 960px) {
+      .hero-grid,
+      .mapping-workspace,
+      .setting-grid,
+      .reactions-layout,
+      .closing-card,
+      .age-tab-panel.active,
+      .contrast-panel,
+      .dodont-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .mapping-output-card {
+        position: static;
+      }
+
+      .emotion-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .journey-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .validation-response {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .emotion-grid,
+      .journey-grid,
+      .profile-row {
+        grid-template-columns: 1fr;
+      }
+
+      .top-nav-inner {
+        justify-content: center;
+      }
+
+      .nav-links {
+        justify-content: center;
+      }
+
+      section {
+        padding: 48px 0;
+      }
+    }
+
+    .print-only-header {
+      display: none;
+    }
+
+    /* Print styles: Print only the personalized mapping & conversation script cleanly */
+    @media print {
+      body {
+        background: #FFFFFF;
+        font-size: 14px;
+      }
+      .print-only-header {
+        display: block;
+        margin-bottom: 16px;
+        padding-bottom: 12px;
+        border-bottom: 2px solid var(--sage);
+      }
+      .top-nav,
+      .scroll-progress,
+      .hero,
+      .validation-band,
+      #why-tell,
+      .mapping-controls-card,
+      #conversation,
+      #reactions,
+      #journey,
+      footer,
+      .output-actions,
+      .copy-feedback,
+      .section-header {
+        display: none !important;
+      }
+      .mapping-section {
+        background: #FFFFFF !important;
+        border: none !important;
+        padding: 0 !important;
+      }
+      .mapping-workspace {
+        display: block !important;
+      }
+      .mapping-output-card {
+        box-shadow: none !important;
+        border: 1px solid #CBD5E1 !important;
+        position: static !important;
+      }
+      .script-box {
+        max-height: none !important;
+        overflow: visible !important;
+        background: #FFFFFF !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="scroll-progress" aria-hidden="true">
+    <div class="scroll-progress-bar" id="scrollProgress"></div>
+  </div>
+
+  <nav class="top-nav" aria-label="ניווט ראשי">
+    <div class="top-nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>הדרך שלנו יחד</span>
+      </a>
+      <div class="nav-links">
+        <a href="#validation">הלב שלכם</a>
+        <a href="#why-tell">למה לספר?</a>
+        <a href="#mapping" class="nav-cta">מיפוי אישי ותסריט</a>
+        <a href="#conversation">איך מדברים?</a>
+        <a href="#reactions">תגובות הילד</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero" id="top">
+    <div class="container">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow sage">מדריך מונגש להורים • שיתוף אבחנת האוטיזם</span>
+          <h1>לדבר עם הילד על האוטיזם שלו — <span class="highlight">בגאווה, בכנות וברוגע</span></h1>
+          <p class="hero-subtitle">
+            השיחה הזו לא צריכה להיות דרמטית, מושלמת או חד־פעמית. היא מתחילה בלב פתוח, בהיכרות העמוקה שלכם עם הילד שלכם, ובהבנה ששונות נוירולוגית היא חלק טבעי ובעל ערך ממי שהוא.
+          </p>
+          <div class="hero-actions">
+            <a href="#mapping" class="btn btn-primary">בניית מפה אישית לילד שלי</a>
+            <a href="#validation" class="btn btn-secondary">רגע לפני: מה עובר לי בלב?</a>
+          </div>
+          <div class="hero-badges">
+            <span>✓ מותאם אישית לגיל ולשפה</span>
+            <span>✓ דגש על כוחות ואתגרים יחד</span>
+            <span>✓ הדפסה ושמירה לשיחה</span>
+          </div>
+        </div>
+
+        <div class="hero-illustration" aria-hidden="true">
+          <svg viewBox="0 0 420 290" width="100%" height="auto" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="skyGrad" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#E8F3F0"/>
+                <stop offset="100%" stop-color="#FDF0E9"/>
+              </linearGradient>
+            </defs>
+            <rect x="12" y="12" width="396" height="266" rx="24" fill="url(#skyGrad)"/>
+            <!-- Soft constellation representing unique wiring -->
+            <circle cx="95" cy="70" r="5" fill="#5C4B8A" opacity="0.7"/>
+            <circle cx="145" cy="50" r="7" fill="#2D6A5F" opacity="0.8"/>
+            <circle cx="205" cy="68" r="4" fill="#C2653E" opacity="0.8"/>
+            <circle cx="265" cy="48" r="6" fill="#5C4B8A" opacity="0.65"/>
+            <circle cx="325" cy="76" r="5" fill="#2D6A5F" opacity="0.75"/>
+            <path d="M95 70 L145 50 L205 68 L265 48 L325 76" stroke="#5C4B8A" stroke-width="1.8" stroke-dasharray="4 4" fill="none" opacity="0.55"/>
+            <!-- Path -->
+            <path d="M40 250 Q210 195 380 246" stroke="#2D6A5F" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.22"/>
+            <path d="M40 250 Q210 195 380 246" stroke="#2D6A5F" stroke-width="2.5" stroke-dasharray="6 6" fill="none" opacity="0.5"/>
+            <!-- Parent figure -->
+            <circle cx="170" cy="128" r="21" fill="#C2653E"/>
+            <path d="M142 222 C142 172 198 172 198 222 Z" fill="#2D6A5F"/>
+            <!-- Child figure -->
+            <circle cx="242" cy="158" r="16" fill="#E39D7B"/>
+            <path d="M220 222 C220 185 264 185 264 222 Z" fill="#5C4B8A"/>
+            <!-- Holding hands / warm arc -->
+            <path d="M188 188 Q210 198 226 194" stroke="#1E293B" stroke-width="4" stroke-linecap="round" fill="none"/>
+            <!-- Heart / speech spark -->
+            <circle cx="207" cy="112" r="18" fill="#FFFFFF" opacity="0.9"/>
+            <path d="M207 120 C207 120 197 113 197 107.5 C197 104.5 199.5 102.5 202.2 102.5 C204.3 102.5 206 103.8 207 105.4 C208 103.8 209.7 102.5 211.8 102.5 C214.5 102.5 217 104.5 217 107.5 C217 113 207 120 207 120 Z" fill="#C2653E"/>
+          </svg>
+          <div class="hero-quote-pill">
+            ״צעד קטן של כנות עשוי להיות תחילתו של מסע שלם של קבלה עצמית וחוסן.״
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- SECTION 1: VALIDATION FOR PARENTS -->
+  <section id="validation" class="validation-band">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow terracotta">שלב ראשון • מקום להורים</span>
+        <h2 class="section-title">לפני שמדברים עם הילד: איך הלב שלכם מרגיש עכשיו?</h2>
+        <p class="section-lead">
+          קבלת אבחנת אוטיזם והמחשבה על השיחה עם הילד מציפות רגשות עמוקים ומנוגדים. אין רגש ״לא נכון״ בתהליך הזה. לחצו על מה שהכי קרוב אליכם ברגע זה:
+        </p>
+      </div>
+
+      <div class="emotion-grid" role="tablist" aria-label="רגשות הוריים">
+        <button class="emotion-btn active" data-emotion="fear" role="tab" aria-selected="true">
+          <span class="emotion-title">😟 פחד מתווית</span>
+          <span class="emotion-sub">״אני מפחד/ת שזה יקטין אותו או יצלק אותו״</span>
+        </button>
+        <button class="emotion-btn" data-emotion="confusion" role="tab" aria-selected="false">
+          <span class="emotion-title">🌀 בלבול ועומס</span>
+          <span class="emotion-sub">״אני בעצמי עדיין מנסה להבין מה זה אומר״</span>
+        </button>
+        <button class="emotion-btn" data-emotion="grief" role="tab" aria-selected="false">
+          <span class="emotion-title">💔 עצב וכאב</span>
+          <span class="emotion-sub">״זה לא מה שדמיינתי, וקשה לי לראות שקשה לו״</span>
+        </button>
+        <button class="emotion-btn" data-emotion="guilt" role="tab" aria-selected="false">
+          <span class="emotion-title">⏳ אשמה על הזמן</span>
+          <span class="emotion-sub">״אולי חיכינו יותר מדי? האם איחרנו?״</span>
+        </button>
+        <button class="emotion-btn" data-emotion="future" role="tab" aria-selected="false">
+          <span class="emotion-title">🔭 דאגה מהעתיד</span>
+          <span class="emotion-sub">״מה יהיה בבית הספר, בצבא, בזוגיות?״</span>
+        </button>
+        <button class="emotion-btn" data-emotion="relief" role="tab" aria-selected="false">
+          <span class="emotion-title">🌿 הקלה וסקרנות</span>
+          <span class="emotion-sub">״הרבה דברים פתאום מסתדרים, איך מתחילים?״</span>
+        </button>
+      </div>
+
+      <div class="validation-response" id="validationBox" aria-live="polite">
+        <div>
+          <h3 id="valTitle">הפחד מתווית מובן לגמרי — והוא מגיע מאהבה</h3>
+          <p id="valBody1">
+            הורים רבים חוששים שאם יגידו את המילה ״אוטיזם״, הילד ירגיש מוגבל, מסומן או ״פחות״ מאחרים. הפחד הזה נובע מהרצון הטבעי שלכם להגן עליו.
+          </p>
+          <p id="valBody2">
+            המציאות מראה את ההיפך: השם עצמו אינו יוצר את הקושי — הקושי או השונות כבר קיימים בחוויה היומיומית של הילד. כשהשם ניתן בגישה מכבדת ומאוזנת, הוא לא ״מקטין״ את הילד אלא נותן לו מפה להבין את עצמו.
+          </p>
+          <div class="validation-tip" id="valTip">
+            <strong>תזכורת מרגיעה:</strong> מילה מדויקת לא מגבילה ילד — היא משחררת אותו מהניחוש למה העולם מרגיש לו אחרת.
+          </div>
+        </div>
+      </div>
+
+      <div class="parent-anchor-box">
+        <div class="anchor-icon" aria-hidden="true">⚓</div>
+        <div>
+          <h4 style="margin-bottom:4px; font-size:18px;">הבחנה חשובה להורים: הדאגות שלנו מול ההווה של הילד</h4>
+          <p style="margin:0; color:var(--ink-secondary); font-size:16.5px;">
+            טבעי שאתם חושבים קדימה על עתיד, חברה ועצמאות. <strong>אבל הילד שלכם חי כאן ועכשיו.</strong> ילדים אינם עסוקים בחרדות לעתיד הרחוק — הם עסוקים בשאלה למה רועש להם בהפסקה, למה קשה להם לעבור ממשחק למקלחת, או במה הם מצטיינים. השאירו את דאגות העתיד למרחב של המבוגרים (זוגי או טיפולי), והביאו לשיחה עם הילד רוגע, אמת ופשוטות.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 2: WHY TELL AT EVERY AGE -->
+  <section id="why-tell">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow plum">הבסיס • שקיפות ואמון</span>
+        <h2 class="section-title">למה חשוב לספר לילד בכל גיל — ולא לשמור בסוד?</h2>
+        <p class="section-lead">
+          לפעמים מתחשק ״לחכות שיגדל״ או ״לא להכביד עליו״. אבל שתיקה לא משאירה חלל ריק — היא משאירה את הילד למלא את הפערים לבד.
+        </p>
+      </div>
+
+      <div class="contrast-toggle-wrap">
+        <div class="contrast-header">
+          <div>
+            <h3 style="margin-bottom:4px;">הציצו פנימה: מה קורה אצל הילד כשהנושא סוד מול כשהוא מדובר?</h3>
+            <p style="margin:0; font-size:15.5px; color:var(--ink-muted);">החליפו בין המצבים כדי לראות את ההבדל בחוויה הפנימית של הילד</p>
+          </div>
+          <div class="toggle-pills" role="group" aria-label="השוואת חווית הילד">
+            <button class="toggle-pill active" data-mode="secret">כשהאבחנה נשמרת בסוד</button>
+            <button class="toggle-pill" data-mode="open">כשהאבחנה משותפת בפתיחות</button>
+          </div>
+        </div>
+
+        <div class="contrast-panel" id="contrastPanel">
+          <div class="contrast-card secret-view">
+            <h4>💭 מה הילד שומע בתוכו:</h4>
+            <p id="contrastInner">״לכולם קל בהפסקה ולי קשה. כולם מצליחים להבין מה המורה רוצה ואני נבהל. למה אני הולך לחוג כישורים חברתיים ולאח שלי לא? כנראה שאני פשוט מוזר, עצלן או מקולקל.״</p>
+          </div>
+          <div class="contrast-card secret-view" id="contrastImpactCard">
+            <h4>🔒 מה הילד לומד מהשתיקה:</h4>
+            <p id="contrastOuter">כשמבוגרים מתלחשים או מסתירים מסמכים, הילד קולט שיש עליו ״סוד מסוכן או מביש״. הבושה גדלה דווקא מהמסתורין — לא מהעובדות.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="pillars-grid">
+        <article class="pillar-card">
+          <span class="pillar-num">1</span>
+          <h3>הילד כבר יודע שמשהו אחר</h3>
+          <p>גם ילדים צעירים מאוד חשים שהחוויה שלהם שונה — ברעש, בקשרים חברתיים או בעייפות. בלי הסבר אמיתי, הילד נוטה להאשים את עצמו ולהמציא סיפור קשה יותר מהמציאות.</p>
+        </article>
+        <article class="pillar-card">
+          <span class="pillar-num">2</span>
+          <h3>גילוי מפרק בושה ובונה אמון</h3>
+          <p>כשהורה מדבר על אוטיזם בקול רגוע ובטוח, המסר הוא: ״אין בך שום דבר להסתיר״. אבחנה שמדוברת בגובה העיניים מלמדת את הילד שהוא יכול לסמוך עליכם עם האמת.</p>
+        </article>
+        <article class="pillar-card">
+          <span class="pillar-num">3</span>
+          <h3>שותפות בטיפולים ובהתאמות</h3>
+          <p>כשהילד יודע למה יש לו אוזניות, סייעת, הפסקות או קבוצה חברתית — הוא מפסיק להרגיש ש״מתקנים אותו״, ומתחיל להבין מה עוזר לו להרגיש טוב.</p>
+        </article>
+        <article class="pillar-card">
+          <span class="pillar-num">4</span>
+          <h3>זהות חיובית וחוסן רגשי</h3>
+          <p>הכרת דרך הפעולה של המוח מאפשרת קבלה עצמית, מפחיתה שחיקה מ״מסכות״ חברתיות (Masking), ומקטינה חרדה ואשמה עצמית לאורך השנים.</p>
+        </article>
+        <article class="pillar-card">
+          <span class="pillar-num">5</span>
+          <h3>הבסיס לסנגור עצמי</h3>
+          <p>אי אפשר לבקש התאמות או לשמור על גבולות בלי לדעת מי אני. ילד שמבין את האוטיזם שלו לומד להגיד: ״אני צריך שקט״, ״ככה אני לומד הכי טוב״.</p>
+        </article>
+        <article class="pillar-card">
+          <span class="pillar-num">6</span>
+          <h3>גילוי בגיל צעיר מגן בבגרות</h3>
+          <p>מחקרים ועדויות של בוגרים אוטיסטים מראים שאנשים שגדלו בידיעה פתוחה ותומכת על האוטיזם שלהם מדווחים על דימוי עצמי טוב יותר ורווחה נפשית גבוהה יותר מאלו שגילו מאוחר או חוו הסתרה.</p>
+        </article>
+      </div>
+
+      <div class="every-age-banner">
+        <div style="font-size:30px; line-height:1;" aria-hidden="true">🌱</div>
+        <div>
+          <h3 style="font-size:20px; margin-bottom:6px; color:var(--plum);">האם יש גיל מאוחר מדי? ממש לא.</h3>
+          <p style="margin:0; color:var(--ink-secondary); font-size:16.5px;">
+            בגיל 4 מספרים בשפה של חיות, משחק וחושים; בגיל 9 מדברים על מוח שחושב אחרת ועל חברויות; ובגיל 15 אפשר לומר בכנות גם: ״שמרנו את זה כי לא ידענו איך לספר ורצינו להגן עליך, והיום אנחנו מבינים שמגיע לך לדעת ולהכיר את עצמך באמת״. <strong>בכל גיל — אמת רכה עדיפה על סוד.</strong>
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 3: INTERACTIVE CHILD MAPPING STUDIO -->
+  <section id="mapping" class="mapping-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow sage">כלי מעשי • חליפה בתפירה עילית אישית</span>
+        <h2 class="section-title">מיפוי היכולות וההתמודדויות של הילד שלי</h2>
+        <p class="section-lead">
+          אין שני ילדים אוטיסטים זהים. לפני השיחה, אספו מידע על הילד הספציפי שלכם: מה הוא יודע לעשות נהדר? מה קשה לו? ובמה הוא זקוק לעזרה? סמנו למטה את המאפיינים — ומיד בצד תיבנה עבורכם <strong>מפה אישית וטיוטת שיחה מוכנה</strong>.
+        </p>
+      </div>
+
+      <div class="mapping-workspace">
+        <!-- Left: Form & Chips -->
+        <div class="mapping-controls-card">
+          <div class="profile-row">
+            <div class="field-group">
+              <label for="childNameInput">שם הילד/ה (רשות)</label>
+              <input type="text" id="childNameInput" class="text-input" placeholder="למשל: נועם / מאיה">
+            </div>
+            <div class="field-group">
+              <label>פנייה ומגדר</label>
+              <div class="seg-control" id="genderControl">
+                <button type="button" class="seg-btn active" data-gender="m">ילד (אתה)</button>
+                <button type="button" class="seg-btn" data-gender="f">ילדה (את)</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="field-group" style="margin-bottom:24px;">
+            <label>קבוצת גיל והתאמת השפה</label>
+            <div class="seg-control" id="ageControl">
+              <button type="button" class="seg-btn" data-age="young">גיל רך (4–7)</button>
+              <button type="button" class="seg-btn active" data-age="elementary">יסודי (8–11)</button>
+              <button type="button" class="seg-btn" data-age="teen">מתבגרים (12+)</button>
+            </div>
+          </div>
+
+          <!-- Domain 1: Strengths -->
+          <div class="map-domain">
+            <div class="domain-head">
+              <div class="domain-title">✨ 1. כוחות, יכולות ותחומי עניין</div>
+            </div>
+            <div class="domain-hint">במה המוח של הילד מצטיין? מה גורם לו לניצוץ בעיניים?</div>
+            <div class="chips-wrap" id="chips-strengths">
+              <button type="button" class="trait-chip selected" data-cat="strengths">זיכרון מעולה לפרטים</button>
+              <button type="button" class="trait-chip selected" data-cat="strengths">תחומי עניין עמוקים ומרתקים</button>
+              <button type="button" class="trait-chip" data-cat="strengths">כנות וישירות</button>
+              <button type="button" class="trait-chip" data-cat="strengths">קליטה מהירה וחשיבה חדה</button>
+              <button type="button" class="trait-chip" data-cat="strengths">דמיון ויצירתיות</button>
+              <button type="button" class="trait-chip" data-cat="strengths">חוש צדק ורגישות מוסרית</button>
+              <button type="button" class="trait-chip" data-cat="strengths">יכולת ריכוז מדהימה במה שמעניין אותו</button>
+              <button type="button" class="trait-chip" data-cat="strengths">חוש הומור ייחודי</button>
+            </div>
+            <div class="custom-add-row">
+              <input type="text" class="text-input custom-input" data-target="strengths" placeholder="הוסיפו חוזקה אישית (למשל: מצייר מדהים, מבין בדינוזאורים)...">
+              <button type="button" class="btn-small add-custom-btn" data-target="strengths">+ הוספה</button>
+            </div>
+          </div>
+
+          <!-- Domain 2: Sensory & Body -->
+          <div class="map-domain">
+            <div class="domain-head">
+              <div class="domain-title">🎧 2. חוויה חושית, גוף וויסות</div>
+            </div>
+            <div class="domain-hint">אילו תחושות הגוף קולט בעוצמה? מה מציף ומה עוזר להירגע?</div>
+            <div class="chips-wrap" id="chips-sensory">
+              <button type="button" class="trait-chip selected" data-cat="sensory">רגישות לרעש ולמקומות הומי אדם</button>
+              <button type="button" class="trait-chip" data-cat="sensory">רגישות לבגדים, תוויות או מרקמי אוכל</button>
+              <button type="button" class="trait-chip" data-cat="sensory">צורך בתנועה (קפיצות, סיבובים, נענוע)</button>
+              <button type="button" class="trait-chip selected" data-cat="sensory">התעייפות מהירה מעומס גירויים</button>
+              <button type="button" class="trait-chip" data-cat="sensory">צורך במקום שקט ובטוח להירגע</button>
+              <button type="button" class="trait-chip" data-cat="sensory">רגישות לאורות חזקים או ריחות</button>
+            </div>
+            <div class="custom-add-row">
+              <input type="text" class="text-input custom-input" data-target="sensory" placeholder="הוסיפו מאפיין חושי (למשל: לא אוהב קניונים, נרגע במוזיקה)...">
+              <button type="button" class="btn-small add-custom-btn" data-target="sensory">+ הוספה</button>
+            </div>
+          </div>
+
+          <!-- Domain 3: Social, Communication & Thinking -->
+          <div class="map-domain">
+            <div class="domain-head">
+              <div class="domain-title">🧩 3. תקשורת, קשרים ודפוסי חשיבה</div>
+            </div>
+            <div class="domain-hint">איך הילד מתמודד עם חברה, שינויים והתארגנות?</div>
+            <div class="chips-wrap" id="chips-social">
+              <button type="button" class="trait-chip selected" data-cat="social">קושי במצבים חברתיים או בהבנת רמזים</button>
+              <button type="button" class="trait-chip" data-cat="social">העדפה למשחק אחד־על־אחד או לזמן לבד</button>
+              <button type="button" class="trait-chip selected" data-cat="social">קושי עם שינויים פתאומיים ומעברים</button>
+              <button type="button" class="trait-chip" data-cat="social">הבנה ישירה ומילולית של דברים</button>
+              <button type="button" class="trait-chip" data-cat="social">מאמץ גדול ״להתאים את עצמו״ בכיתה</button>
+              <button type="button" class="trait-chip" data-cat="social">דיבור נלהב וארוך על נושא אהוב</button>
+            </div>
+            <div class="custom-add-row">
+              <input type="text" class="text-input custom-input" data-target="social" placeholder="הוסיפו מאפיין (למשל: קשה לו כשהלו״ז משתנה בבוקר)...">
+              <button type="button" class="btn-small add-custom-btn" data-target="social">+ הוספה</button>
+            </div>
+          </div>
+
+          <!-- Domain 4: Supports -->
+          <div class="map-domain">
+            <div class="domain-head">
+              <div class="domain-title">🛠️ 4. במה הוא זקוק לעזרה והתאמות?</div>
+            </div>
+            <div class="domain-hint">אילו דברים קטנים וגדולים עוזרים לו להרגיש בטוח ולהצליח?</div>
+            <div class="chips-wrap" id="chips-supports">
+              <button type="button" class="trait-chip selected" data-cat="supports">הכנה והתראה מראש לפני שינוי</button>
+              <button type="button" class="trait-chip" data-cat="supports">אוזניות או פינה שקטה למנוחה</button>
+              <button type="button" class="trait-chip selected" data-cat="supports">תיווך ועזרה בקשרים עם חברים</button>
+              <button type="button" class="trait-chip" data-cat="supports">סדר יום ברור ומוכר</button>
+              <button type="button" class="trait-chip" data-cat="supports">זמן התאוששות בבית אחרי יום עמוס</button>
+              <button type="button" class="trait-chip" data-cat="supports">הוראות קצרות וברורות</button>
+            </div>
+            <div class="custom-add-row">
+              <input type="text" class="text-input custom-input" data-target="supports" placeholder="הוסיפו תמיכה (למשל: פגישות עם המטפלת, אישור לצאת מהכיתה)...">
+              <button type="button" class="btn-small add-custom-btn" data-target="supports">+ הוספה</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Live Generated Map & Script -->
+        <div class="mapping-output-card">
+          <div class="print-only-header" id="printSummaryHeader"></div>
+          <div class="output-head">
+            <h3 style="margin:0; font-size:21px;">המפה האישית ותסריט השיחה</h3>
+            <span class="output-badge" id="ageBadge">מותאם לגיל יסודי</span>
+          </div>
+          <p style="margin:0 0 14px; font-size:15px; color:var(--ink-secondary);">
+            זהו ניסוח חי שמשתנה לפי הבחירות שלכם. קראו אותו, שנו מילים כך שיישמעו טבעיות בקול שלכם, והדפיסו אם תרצו:
+          </p>
+
+          <div class="script-box" id="liveScriptOutput" aria-live="polite">
+            <!-- Dynamically populated by JS -->
+          </div>
+
+          <div class="output-actions">
+            <button type="button" class="btn btn-primary" id="copyScriptBtn">📋 העתקת הסיכום</button>
+            <button type="button" class="btn btn-secondary" id="printScriptBtn">🖨️ הדפסה / שמירה כ-PDF</button>
+            <button type="button" class="btn btn-secondary" id="resetMapBtn" style="flex:0 0 auto;">איפוס</button>
+          </div>
+          <div class="copy-feedback" id="copyFeedback" aria-live="polite"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 4: SETTING & CONVERSATION PROCESS -->
+  <section id="conversation">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow amber">המדריך המעשי • סטינג ומהלך</span>
+        <h2 class="section-title">הסטינג ותהליך השיחה: איפה, מתי ואיך מדברים?</h2>
+        <p class="section-lead">
+          אחרי שמיפיתם את הילד, בחרו תנאים שיתנו לו ביטחון ויאפשרו לכם להיות רגועים, כנים ונוכחים.
+        </p>
+      </div>
+
+      <div class="setting-grid">
+        <!-- Setting Checklist -->
+        <div class="checklist-card">
+          <h3 style="margin-bottom:6px;">🛋️ צ׳קליסט לסטינג בטוח (סמנו לפני שמתחילים)</h3>
+          <p style="margin:0 0 16px; font-size:15.5px; color:var(--ink-muted);">תנאים נכונים מורידים את העומס החושי והרגשי של השיחה:</p>
+
+          <div class="check-item" role="checkbox" aria-checked="false" tabindex="0">
+            <div class="check-box"></div>
+            <div>
+              <strong>מרחב שקט, מוכר ובטוח עבור הילד</strong>
+              <div style="font-size:15px; color:var(--ink-secondary);">בחדר, על הספה או בטיול רגוע — לא תוך כדי נסיעה חפוזה ולא מיד אחרי תקרית או מריבה.</div>
+            </div>
+          </div>
+
+          <div class="check-item" role="checkbox" aria-checked="false" tabindex="0">
+            <div class="check-box"></div>
+            <div>
+              <strong>זמן מתוכנן ללא הפרעות וללא לחץ לצאת</strong>
+              <div style="font-size:15px; color:var(--ink-secondary);">בלי אחים ברקע, בלי מסכים שמסיחים, ועם מרווח זמן שאחריו אפשר להירגע, לצייר או לשחק.</div>
+            </div>
+          </div>
+
+          <div class="check-item" role="checkbox" aria-checked="false" tabindex="0">
+            <div class="check-box"></div>
+            <div>
+              <strong>אני מגיע/ה בכנות וברוגע — בלי ״דרמה״</strong>
+              <div style="font-size:15px; color:var(--ink-secondary);">הטון שלכם מלמד את הילד איך להרגיש. דברו בטבעיות, בלי לחישה, זיוף או אווירה של ״בשורה קשה״.</div>
+            </div>
+          </div>
+
+          <div class="check-item" role="checkbox" aria-checked="false" tabindex="0">
+            <div class="check-box"></div>
+            <div>
+              <strong>עזרים שמתאימים לערוץ של הילד</strong>
+              <div style="font-size:15px; color:var(--ink-secondary);">יש ילדים שנעזרים בסיפור מאויר, בציור על דף, ברשימת החוזקות מהמיפוי או בקומיקס קצר.</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4-Step Conversation Flow -->
+        <div class="steps-timeline">
+          <div class="step-card">
+            <h4>שלב 1: פתיחה מתוך מוכרות ונרמול</h4>
+            <p>מתחילים מהתנהגויות וחוויות יומיומיות שגם ההורה וגם הילד מכירים — ומסירים מהן אשמה.</p>
+            <div class="step-example">״שמת לב שכשנכנסים למקום רועש כמו קניון זה ממש מעייף לך את הראש? זה בסדר גמור — לא כולם בנויים אותו דבר.״</div>
+          </div>
+
+          <div class="step-card" style="border-right-color: var(--plum);">
+            <h4 style="color:var(--plum);">שלב 2: נתינת שם — שונות נוירולוגית</h4>
+            <p>מסבירים שמוחות שונים מעבדים מידע, רגשות וחושים בצורה שונה — ומחברים את המילה ״אוטיזם״ גם לכוחות וגם לאתגרים.</p>
+            <div class="step-example">״המוח שלך עובד בצורה מאוד ייחודית — בגלל זה אתה זוכר כל כך הרבה פרטים, וגם בגלל זה רעשים מציפים אותך. לדרך הזו שהמוח עובד קוראים אוטיזם.״</div>
+          </div>
+
+          <div class="step-card" style="border-right-color: var(--amber);">
+            <h4 style="color:var(--amber);">שלב 3: חיבור ל״כאן ועכשיו״</h4>
+            <p>קשרו את ההבנה החדשה לחיים של הילד היום: מה עוזר לו להרגיש בנוח, ולמה יש לו התאמות או פגישות טיפוליות.</p>
+            <div class="step-example">״עכשיו כשאנחנו יודעים את זה, יותר קל לנו לעזור לך — למשל לתת לך התראה מראש לפני שמשהו משתנה, או פינה שקטה כשצריך.״</div>
+          </div>
+
+          <div class="step-card" style="border-right-color: var(--terracotta);">
+            <h4 style="color:var(--terracotta);">שלב 4: הזמנה לשאלות — ודלת פתוחה</h4>
+            <p>סיימו בלי לחץ לקבל תשובה מיד. הזכירו שזו רק ההתחלה של שיח מתמשך, ושמותר לשאול כל שאלה בכל זמן.</p>
+            <div class="step-example">״אתה לא חייב להגיב עכשיו. אם יעלו לך שאלות הערב, בעוד שבוע או בעוד חודש — תמיד אפשר לשאול אותי.״</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Age Tabs -->
+      <div class="age-tabs-card">
+        <h3 style="margin-bottom:14px;">🗣️ גילאים שונים, מילים שונות: דוגמאות לשיחה לפי גיל</h3>
+        <div class="tab-bar" role="tablist">
+          <button class="tab-btn active" data-agetab="t-young" role="tab">גיל רך (4–7)</button>
+          <button class="tab-btn" data-agetab="t-elem" role="tab">גיל יסודי (8–11)</button>
+          <button class="tab-btn" data-agetab="t-teen" role="tab">נוער ומתבגרים (12+)</button>
+        </div>
+
+        <div class="age-tab-panel active" id="t-young">
+          <div>
+            <h4 style="margin-bottom:8px;">עקרונות לגיל הרך</h4>
+            <p>בגיל הזה הילד לומד בצורה מוחשית וקצרה (5–10 דקות מספיקות לגמרי). דברו דרך הגוף, החושים והמשחק, השתמשו בספר או בציור, ואל תעמיסו הסברים תיאורטיים.</p>
+            <p style="color:var(--ink-muted); font-size:15.5px;">💡 טיפ: סיימו בפעילות נעימה ומוכרת שהילד אוהב, כדי שיישאר עם תחושת ביטחון.</p>
+          </div>
+          <div class="dialogue-sample">
+            <strong>דוגמה קצרה לשיח:</strong><br>
+            ״לכל ילד יש מוח שמחליט איך הוא שומע, רואה ומרגיש. המוח שלך הוא מוח מהיר ומיוחד מאוד — הוא רואה נמלים קטנות על הרצפה וזוכר הכול על רכבות, אבל לפעמים כשיש המון רעש בגן, המוח מתעייף מהר ורוצה שקט. לסוג המוח המיוחד הזה קוראים אוטיזם. ובגלל שאנחנו יודעים את זה, אנחנו יודעים גם לתת לך חיבוק או מקום שקט כשאתה צריך.״
+          </div>
+        </div>
+
+        <div class="age-tab-panel" id="t-elem">
+          <div>
+            <h4 style="margin-bottom:8px;">עקרונות לגיל היסודי</h4>
+            <p>ילדים בגיל יסודי כבר משווים את עצמם לחברים בכיתה ושמים לב לטיפולים או לסיוע. הם צריכים הסבר שמפרק תחושת ״אני שונה לרעה״ ומסביר להם את מפת הכוחות והקשיים שלהם.</p>
+            <p style="color:var(--ink-muted); font-size:15.5px;">💡 טיפ: דברו בצורה מאוזנת — לא רק על מה שקשה בכיתה, אלא גם על איפה שהילד מבריק.</p>
+          </div>
+          <div class="dialogue-sample">
+            <strong>דוגמה קצרה לשיח:</strong><br>
+            ״זוכר שהלכנו למפגשים שבדקו איך אתה חושב ולומד? גילינו משהו ממש משמעותי עליך. כמו שיש אנשים שלומדים יותר דרך העיניים ויש כאלה שדרך הידיים, המוח שלך עובד בצורה שנקראת אוטיזם. זה מסביר למה יש לך זיכרון מטורף וידע עצום בנושאים שאתה אוהב, וגם למה לפעמים קשה להבין רמזים בהפסקה או כשמשנים תוכניות ברגע האחרון. יש בך הכול — ואנחנו כאן לחשוב יחד מה עוזר לך.״
+          </div>
+        </div>
+
+        <div class="age-tab-panel" id="t-teen">
+          <div>
+            <h4 style="margin-bottom:8px;">עקרונות לגיל ההתבגרות</h4>
+            <p>מתבגרים רגישים לזהות, שייכות ואותנטיות. דברו איתם בגובה העיניים, כשותפים מלאים. תנו מקום לחוויה שלהם (למשל, תשישות מ״העמדת פנים״ חברתית), ושתפו אותם בבחירה מה ואיך לספר לסביבה.</p>
+            <p style="color:var(--ink-muted); font-size:15.5px;">💡 טיפ: כדאי להכיר יחד דמויות, יוצרים או סרטונים של בוגרים אוטיסטים שמדברים בגאווה ובגילוי לב.</p>
+          </div>
+          <div class="dialogue-sample">
+            <strong>דוגמה קצרה לשיח:</strong><br>
+            ״רצינו לשתף אותך בכנות במשהו שעלה בהערכה. המוח שלך מעבד את העולם בצורה אוטיסטית. אולי שמת לב שלפעמים אירועים חברתיים מרוקנים לך את הסוללה מהר, או שאתה מרגיש שאתה מתאמץ פי שניים מאחרים ״להתנהג רגיל״. זו לא בעיה באופי שלך — זו שונות נוירולוגית. אתה לא לבד בזה, ואנחנו רוצים לשמוע איך זה מרגיש לך ואיך נוכל להקל עליך בבית ובבית הספר.״
+          </div>
+        </div>
+      </div>
+
+      <div class="dodont-grid">
+        <div class="dodont-card do">
+          <h4 style="color:var(--sage-dark); font-size:19px;">✓ מה מחזק ועוזר בשיחה</h4>
+          <ul>
+            <li>להגיד את המילה המפורשת <strong>״אוטיזם״</strong> בקול בטוח ונקי מבושה.</li>
+            <li>להדגיש כוחות וחוזקות אמיתיות לצד ההתמודדויות.</li>
+            <li>להסביר שאוטיזם אינו מחלה או משהו שצריך ״להבריא״ ממנו.</li>
+            <li>לשמור על שיחה קצרה וברורה — בלי הרצאה ארוכה.</li>
+            <li>לכבד את הקצב של הילד אם הוא רוצה הפסקה.</li>
+          </ul>
+        </div>
+        <div class="dodont-card dont">
+          <h4 style="color:var(--terracotta); font-size:19px;">✕ ממה כדאי להימנע</h4>
+          <ul>
+            <li>דימויים שמצמצמים לליקוי (״משהו במוח שלך קצת מקולקל״).</li>
+            <li>לדבר בעיקר על קשיים, תסמינים ו״מה שאנשים לא יכולים לעשות״.</li>
+            <li>להשליך את דאגות העתיד שלנו על כתפי הילד.</li>
+            <li>ללחוץ על הילד להגיב מיד או להגיד שהוא שמח/מקבל את זה.</li>
+            <li>להגיד ״אל תדאג, לא יראו עליך״ (מסר שמעודד הסתרה ובושה).</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 5: POSSIBLE CHILD REACTIONS -->
+  <section id="reactions" class="reactions-band">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow plum">להיות מוכנים • תגובות שכיחות</span>
+        <h2 class="section-title">איך הילד עשוי להגיב — ואיך מגיבים אליו בביטחון?</h2>
+        <p class="section-lead">
+          גם בשיחה הכי רגישה, תגובות של ילדים מפתיעות לפעמים. המוח האוטיסטי מעבד מידע חדש בקצב ובעוצמה משלו. בחרו תגובה כדי לראות מה עומד מאחוריה ומה כדאי להגיד:
+        </p>
+      </div>
+
+      <div class="reactions-layout">
+        <div class="reaction-list" role="tablist" aria-label="תגובות אפשריות של הילד">
+          <button class="reaction-btn active" data-reaction="silence" role="tab" aria-selected="true">
+            <div>
+              <strong>😶 שתיקה, אדישות או מעבר נושא</strong>
+              <span>״אוקיי. אפשר לחזור למחשב / ללגו?״</span>
+            </div>
+            <span aria-hidden="true">←</span>
+          </button>
+          <button class="reaction-btn" data-reaction="anger" role="tab" aria-selected="false">
+            <div>
+              <strong>⚡ התנגדות, כעס או בריחה</strong>
+              <span>״לא נכון! אני לא אוטיסט! תפסיקו!״</span>
+            </div>
+            <span aria-hidden="true">←</span>
+          </button>
+          <button class="reaction-btn" data-reaction="meltdown" role="tab" aria-selected="false">
+            <div>
+              <strong>🌊 הצפה רגשית או בכי</strong>
+              <span>התפרצות בכי, הסתגרות או התפרקות מאוחר יותר</span>
+            </div>
+            <span aria-hidden="true">←</span>
+          </button>
+          <button class="reaction-btn" data-reaction="relief" role="tab" aria-selected="false">
+            <div>
+              <strong>🌤️ הקלה וסקרנות מיידית</strong>
+              <span>״אה! אז בגלל זה...? איזה מזל שסיפרתם לי״</span>
+            </div>
+            <span aria-hidden="true">←</span>
+          </button>
+          <button class="reaction-btn" data-reaction="concrete" role="tab" aria-selected="false">
+            <div>
+              <strong>❓ שאלות קונקרטיות ומפתיעות</strong>
+              <span>״זה עובר? אצטרך כדורים? מי עוד יודע?״</span>
+            </div>
+            <span aria-hidden="true">←</span>
+          </button>
+          <button class="reaction-btn" data-reaction="shame" role="tab" aria-selected="false">
+            <div>
+              <strong>🛡️ חשש מסטיגמה ודחייה חברתית</strong>
+              <span>״אני לא רוצה שיידעו בבית ספר או שיחשבו שאני מוזר״</span>
+            </div>
+            <span aria-hidden="true">←</span>
+          </button>
+        </div>
+
+        <div class="reaction-detail-card" id="reactionDetail" aria-live="polite">
+          <h3 id="reactTitle">שתיקה, אדישות או חזרה מהירה לשגרה</h3>
+          <div class="reaction-subblock inside">
+            <h4>🔍 מה קורה אצל הילד מתחת לפני השטח?</h4>
+            <p id="reactInside">אצל ילדים אוטיסטים רבים, עיבוד של מידע רגשי וזהותי לוקח זמן. המעבר למשחק מוכר אינו אומר שהילד לא שמע או שלא אכפת לו — זו הדרך של המוח לווסת עומס ולעכל את הדברים בשקט. לעיתים קרובות השאלות יצוצו יומיים או שבועיים אחר כך, דווקא באמבטיה או לפני השינה.</p>
+          </div>
+          <div class="reaction-subblock say">
+            <h4>💬 מה כדאי להגיד ולעשות?</h4>
+            <p id="reactSay">״זה בסדר גמור לחזור לשחק עכשיו. רק רציתי שתדע שאני כאן, ואם תיזכר בשאלה בעוד כמה ימים — אפשר לדבר על זה בכל רגע.״</p>
+          </div>
+          <div class="reaction-subblock avoid">
+            <h4>✋ מה עדיף שלא לעשות?</h4>
+            <p id="reactAvoid">אל תמשכו אותו חזרה לכיסא ואל תנסו ״לוודא שהבין״ עם חידון שאלות. תנו למילים לשקוע בקצב שלו.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 6: ONGOING JOURNEY -->
+  <section id="journey">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow sage">המבט קדימה • תהליך מתמשך</span>
+        <h2 class="section-title">גילוי והבנה הם מסע, לא שיחה חד־פעמית</h2>
+        <p class="section-lead">
+          כאשר השיח נשאר פתוח לאורך הילדות וההתבגרות, מתרחשים ארבעה שינויים עמוקים במשפחה ובילד:
+        </p>
+      </div>
+
+      <div class="journey-grid">
+        <div class="journey-card">
+          <span class="j-icon" aria-hidden="true">🏡</span>
+          <h3>שיח פתוח בבית</h3>
+          <p style="margin:0; font-size:15.5px; color:var(--ink-secondary);">הצרכים של הילד הופכים ממקור למתח לנושא שמדברים עליו בחופשיות כדי שירגיש טוב.</p>
+        </div>
+        <div class="journey-card">
+          <span class="j-icon" aria-hidden="true">🤝</span>
+          <h3>שותפות בטיפולים</h3>
+          <p style="margin:0; font-size:15.5px; color:var(--ink-secondary);">הילד מבין למה הוא הולך לטיפול או לקבוצה, ולוקח חלק פעיל בבחירת כלים שעוזרים לו.</p>
+        </div>
+        <div class="journey-card">
+          <span class="j-icon" aria-hidden="true">🌱</span>
+          <h3>קבלה עצמית וזהות</h3>
+          <p style="margin:0; font-size:15.5px; color:var(--ink-secondary);">דרך ידע, ניסיון והתבוננות, הילד בונה זהות שלמה שאינה נלחמת בעצמה.</p>
+        </div>
+        <div class="journey-card">
+          <span class="j-icon" aria-hidden="true">📣</span>
+          <h3>סנגור עצמי וחוסן</h3>
+          <p style="margin:0; font-size:15.5px; color:var(--ink-secondary);">מתפתחת היכולת לעמוד על הזכויות והגבולות שלו: ״אני חזק, אני מכיר את עצמי, ואני יכול להגן על עצמי״.</p>
+        </div>
+      </div>
+
+      <div class="closing-card">
+        <div>
+          <h2 style="font-size:30px; margin-bottom:12px;">אתם ההורים הטובים ביותר עבור הילד שלכם</h2>
+          <p style="margin-bottom:14px;">
+            אתם לא צריכים נאום מושלם ולא צריכים את כל התשובות מראש. מספיק לבוא עם אמת רגועה, לראות את הילד במלואו — על כוחותיו והתמודדויותיו — ולתת לו להרגיש שהאופן שבו המוח שלו בנוי הוא אהוב ומוערך בבית.
+          </p>
+          <a href="#mapping" class="btn btn-secondary" style="border:none;">חזרה למפת הילד שלי ↑</a>
+        </div>
+        <div style="text-align:center;" aria-hidden="true">
+          <svg viewBox="0 0 260 180" width="230" height="auto" xmlns="http://www.w3.org/2000/svg">
+            <rect x="35" y="45" width="190" height="115" rx="22" fill="#E8F3F0" opacity="0.22" stroke="#FFFFFF" stroke-width="2.5"/>
+            <path d="M98 45 L98 28 C98 20 105 16 113 16 L147 16 C155 16 162 20 162 28 L162 45" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+            <text x="130" y="96" text-anchor="middle" fill="#FFFFFF" font-family="Heebo, sans-serif" font-weight="700" font-size="16">צעד קטן היום</text>
+            <text x="130" y="122" text-anchor="middle" fill="#FDF0E9" font-family="Assistant, sans-serif" font-size="14">התחלה של מסע גדול</text>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      מדריך מונגש להורים על שיתוף אבחנת האוטיזם • מבוסס על גישת השונות הנוירולוגית (Neurodiversity-Affirming) ופיתוח חוסן וזהות חיובית.
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      // 1. Scroll progress bar & active nav link
+      const progressBar = document.getElementById('scrollProgress');
+      const navLinks = document.querySelectorAll('.nav-links a[href^="#"]');
+      const sections = Array.from(document.querySelectorAll('section[id]'));
+
+      function updateScroll() {
+        const scrollTop = window.scrollY;
+        const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+        const pct = docHeight > 0 ? Math.min(100, (scrollTop / docHeight) * 100) : 0;
+        progressBar.style.width = pct + '%';
+
+        let currentId = '';
+        sections.forEach(sec => {
+          if (scrollTop >= sec.offsetTop - 130) {
+            currentId = sec.id;
+          }
+        });
+        navLinks.forEach(link => {
+          link.classList.toggle('active', link.getAttribute('href') === '#' + currentId);
+        });
+      }
+      window.addEventListener('scroll', updateScroll, { passive: true });
+      updateScroll();
+
+      // 2. Parent Emotion Validation
+      const validationData = {
+        fear: {
+          title: 'הפחד מתווית מובן לגמרי — והוא מגיע מאהבה',
+          body1: 'הורים רבים חוששים שאם יגידו את המילה ״אוטיזם״, הילד ירגיש מוגבל, מסומן או ״פחות״ מאחרים. הפחד הזה נובע מהרצון הטבעי שלכם להגן עליו.',
+          body2: 'המציאות מראה את ההיפך: השם עצמו אינו יוצר את הקושי — השונות כבר קיימת בחוויה היומיומית של הילד. כשהשם ניתן בגישה מכבדת ומאוזנת, הוא לא ״מקטין״ את הילד אלא נותן לו מפה להבין את עצמו.',
+          tip: 'תזכורת מרגיעה: מילה מדויקת לא מגבילה ילד — היא משחררת אותו מהניחוש למה העולם מרגיש לו אחרת.'
+        },
+        confusion: {
+          title: 'מותר שגם אתם עדיין בתוך תהליך של למידה',
+          body1: 'אף הורה לא מקבל את האבחנה וכבר יודע הכול למחרת. עיבוד אבחנה (״רזולוציה הורית״) הוא תהליך שדורש זמן, ידע, שאלות ותמיכה עבורכם.',
+          body2: 'אתם לא צריכים להיות מומחים לאוטיזם לפני שמדברים עם הילד. מותר להגיד לילד: ״גם אנחנו עוד לומדים על זה ונמצא תשובות יחד״. הכנות הזו בונה אמון עמוק.',
+          tip: 'תזכורת מרגיעה: אתם לא צריכים לדעת את כל התשובות — מספיק שתהיו הורים סקרנים ונוכחים לצד הילד.'
+        },
+        grief: {
+          title: 'לכאב ולעצב יש מקום — מבלי שהם סותרים את האהבה',
+          body1: 'לפעמים מתלווה לאבחנה כאב שקט: על קשיים שהילד חווה, או על תמונה שדמיינתם ונראית פתאום אחרת. זהו רגש אנושי, שכיח ולגיטימי מאוד.',
+          body2: 'חשוב לתת לעצב הזה מקום מול בן/בת זוג, חבר קרוב או איש מקצוע, כדי שבשיחה מול הילד לא תצטרכו לשאת את הכאב לבד או להסתיר אותו במבוכה.',
+          tip: 'תזכורת מרגיעה: האבל על ציפיות ישנות הוא שלב בדרך לפגוש באמת את הילד הנפלא שכבר כאן.'
+        },
+        guilt: {
+          title: 'לא איחרתם — היום הוא הזמן הנכון להתחיל',
+          body1: 'הורים שואלים את עצמם לפעמים: ״למה לא ראינו קודם?״ או ״למה חיכינו עם השיחה?״. קל לשפוט את עצמנו בדיעבד.',
+          body2: 'פעלתם בכל שלב לפי המידע, הכוחות והעצות שהיו לכם אז. בין אם הילד בן 4 ובין אם הוא בן 16 — הרגע שבו פותחים שיחה כנה ומכבדת הוא רגע מרפא.',
+          tip: 'תזכורת מרגיעה: ילדים מעריכים כנות עכשווית הרבה יותר מאשר שלמות של הורים בעבר.'
+        },
+        future: {
+          title: 'הדאגה לעתיד היא הדאגה שלנו — לא של הילד',
+          body1: 'טבעי שהמחשבה קופצת קדימה לבגרויות, לשירות, לעבודה או לזוגיות. אי־ודאות מעוררת חרדה אצל כל הורה.',
+          body2: 'זכרו שהילד שלכם נמצא בהווה. דווקא כשילדים מבינים את עצמם בגיל צעיר ולומדים להיעזר בלי בושה, הסיכוי שלהם לבנות עתיד יציב ועצמאי גדל משמעותית.',
+          tip: 'תזכורת מרגיעה: כשאנחנו דואגים להווה רגוע ומובן עבור הילד, אנחנו כבר בונים לו את העתיד.'
+        },
+        relief: {
+          title: 'ההקלה היא סימן שמצאתם מפת דרכים',
+          body1: 'הרבה הורים חווים לצד ההתרגשות גם אנחת רווחה: פתאום התנהגויות שנראו מבלבלות מקבלות הקשר, ורגשות אשם על ״למה הוא מתנהג ככה״ נרגעים.',
+          body2: 'הגישה המגלה והסקרנית הזו היא המתנה הטובה ביותר שתוכלו להביא לשיחה עם הילד: ״בוא נכיר יחד איך המוח שלך עובד ומה עושה לך טוב״.',
+          tip: 'תזכורת מרגיעה: ההקלה שלכם עוברת מיד לילד ומשדרת לו ביטחון ותקווה.'
+        }
+      };
+
+      const emotionBtns = document.querySelectorAll('.emotion-btn');
+      const valTitle = document.getElementById('valTitle');
+      const valBody1 = document.getElementById('valBody1');
+      const valBody2 = document.getElementById('valBody2');
+      const valTip = document.getElementById('valTip');
+
+      emotionBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          emotionBtns.forEach(b => {
+            b.classList.remove('active');
+            b.setAttribute('aria-selected', 'false');
+          });
+          btn.classList.add('active');
+          btn.setAttribute('aria-selected', 'true');
+          const d = validationData[btn.dataset.emotion];
+          valTitle.textContent = d.title;
+          valBody1.textContent = d.body1;
+          valBody2.textContent = d.body2;
+          valTip.innerHTML = '<strong>' + d.tip.split(':')[0] + ':</strong>' + d.tip.slice(d.tip.indexOf(':') + 1);
+        });
+      });
+
+      // 3. Contrast Toggle (Secret vs Open)
+      const contrastInner = document.getElementById('contrastInner');
+      const contrastOuter = document.getElementById('contrastOuter');
+      const contrastCards = document.querySelectorAll('.contrast-card');
+      const togglePills = document.querySelectorAll('.toggle-pill');
+
+      togglePills.forEach(pill => {
+        pill.addEventListener('click', () => {
+          togglePills.forEach(p => p.classList.remove('active'));
+          pill.classList.add('active');
+          const mode = pill.dataset.mode;
+
+          if (mode === 'secret') {
+            contrastCards.forEach(c => {
+              c.classList.remove('open-view');
+              c.classList.add('secret-view');
+            });
+            contrastCards[0].querySelector('h4').textContent = '💭 מה הילד שומע בתוכו:';
+            contrastInner.textContent = '״לכולם קל בהפסקה ולי קשה. כולם מצליחים להבין מה המורה רוצה ואני נבהל. למה אני הולך לחוג כישורים חברתיים ולאח שלי לא? כנראה שאני פשוט מוזר, עצלן או מקולקל.״';
+            contrastCards[1].querySelector('h4').textContent = '🔒 מה הילד לומד מהשתיקה:';
+            contrastOuter.textContent = 'כשמבוגרים מתלחשים או מסתירים מסמכים, הילד קולט שיש עליו ״סוד מסוכן או מביש״. הבושה גדלה דווקא מהמסתורין — לא מהעובדות.';
+          } else {
+            contrastCards.forEach(c => {
+              c.classList.remove('secret-view');
+              c.classList.add('open-view');
+            });
+            contrastCards[0].querySelector('h4').textContent = '💡 מה הילד מבין על עצמו:';
+            contrastInner.textContent = '״המוח שלי לא מקולקל — הוא פשוט עובד אחרת משל חלק מהחברים. בגלל זה אני זוכר המון פרטים ומעמיק במה שמעניין אותי, וגם בגלל זה רעשים מעייפים אותי יותר.״';
+            contrastCards[1].querySelector('h4').textContent = '🔓 מה הילד מקבל מהפתיחות:';
+            contrastOuter.textContent = 'כשהנושא מדובר בבית ברוגע, הילד לומד שהזהות שלו בטוחה ומכובדת. הוא הופך לשותף פעיל בטיפולים ולומד לבקש את העזרה שמתאימה לו.';
+          }
+        });
+      });
+
+      // 4. Interactive Mapping Studio & Live Script Generator
+      const state = {
+        name: '',
+        gender: 'm',
+        age: 'elementary'
+      };
+
+      const nameInput = document.getElementById('childNameInput');
+      const genderBtns = document.querySelectorAll('#genderControl .seg-btn');
+      const ageBtns = document.querySelectorAll('#ageControl .seg-btn');
+      const ageBadge = document.getElementById('ageBadge');
+      const scriptOutput = document.getElementById('liveScriptOutput');
+      const copyFeedback = document.getElementById('copyFeedback');
+
+      nameInput.addEventListener('input', () => {
+        state.name = nameInput.value.trim();
+        renderScript();
+      });
+
+      genderBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          genderBtns.forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          state.gender = btn.dataset.gender;
+          renderScript();
+        });
+      });
+
+      ageBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          ageBtns.forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          state.age = btn.dataset.age;
+          const labels = {
+            young: 'מותאם לגיל רך (4–7)',
+            elementary: 'מותאם לגיל יסודי (8–11)',
+            teen: 'מותאם למתבגרים (12+)'
+          };
+          ageBadge.textContent = labels[state.age];
+          renderScript();
+        });
+      });
+
+      // Toggle trait chips
+      function attachChipListener(chip) {
+        chip.addEventListener('click', () => {
+          chip.classList.toggle('selected');
+          renderScript();
+        });
+      }
+
+      document.querySelectorAll('.trait-chip').forEach(attachChipListener);
+
+      // Custom trait additions
+      document.querySelectorAll('.add-custom-btn').forEach(btn => {
+        btn.addEventListener('click', () => addCustomTrait(btn.dataset.target));
+      });
+
+      document.querySelectorAll('.custom-input').forEach(inp => {
+        inp.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter') {
+            e.preventDefault();
+            addCustomTrait(inp.dataset.target);
+          }
+        });
+      });
+
+      function addCustomTrait(target) {
+        const input = document.querySelector(`.custom-input[data-target="${target}"]`);
+        const val = input.value.trim();
+        if (!val) return;
+
+        const wrap = document.getElementById(`chips-${target}`);
+        const newChip = document.createElement('button');
+        newChip.type = 'button';
+        newChip.className = 'trait-chip selected';
+        newChip.dataset.cat = target;
+        newChip.dataset.custom = 'true';
+        newChip.textContent = val;
+        attachChipListener(newChip);
+        wrap.appendChild(newChip);
+        input.value = '';
+        renderScript();
+      }
+
+      function getSelected(cat) {
+        return Array.from(document.querySelectorAll(`#chips-${cat} .trait-chip.selected`))
+          .map(el => el.textContent.trim());
+      }
+
+      function formatList(items) {
+        if (!items.length) return '';
+        if (items.length === 1) return items[0];
+        return items.slice(0, -1).join(', ') + ' ו' + items[items.length - 1];
+      }
+
+      function renderScript() {
+        const esc = (s) => s.replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+        const isF = state.gender === 'f';
+        const nm = state.name;
+        const callName = nm ? `${nm}, ` : '';
+        const you = isF ? 'את' : 'אתה';
+        const childWord = isF ? 'ילדה' : 'ילד';
+        const know = isF ? 'יודעת' : 'יודע';
+        const feel = isF ? 'מרגישה' : 'מרגיש';
+
+        const strengths = getSelected('strengths');
+        const sensory = getSelected('sensory');
+        const social = getSelected('social');
+        const supports = getSelected('supports');
+
+        const challenges = [...sensory, ...social];
+
+        // Update print-only header summary
+        const ageLabelsMap = {
+          young: 'גיל רך (4–7)',
+          elementary: 'גיל יסודי (8–11)',
+          teen: 'מתבגרים (12+)'
+        };
+        const printHeader = document.getElementById('printSummaryHeader');
+        if (printHeader) {
+          printHeader.innerHTML = `
+            <h2 style="margin:0 0 6px; font-size:22px; color:#214F47;">מפת האוטיזם האישית ${nm ? 'של ' + esc(nm) : 'שלנו'} (${ageLabelsMap[state.age]})</h2>
+            <div style="font-size:13.5px; color:#334155;">
+              ${strengths.length ? '<strong>חוזקות:</strong> ' + esc(strengths.join(' • ')) + '<br>' : ''}
+              ${challenges.length ? '<strong>התמודדויות וחושים:</strong> ' + esc(challenges.join(' • ')) + '<br>' : ''}
+              ${supports.length ? '<strong>תמיכות והתאמות:</strong> ' + esc(supports.join(' • ')) : ''}
+            </div>
+          `;
+        }
+
+        let intro = '';
+        let brainPart = '';
+        let strengthsPart = '';
+        let challengesPart = '';
+        let supportsPart = '';
+        let closing = '';
+
+        if (state.age === 'young') {
+          intro = `${callName}${isF ? 'בואי' : 'בוא'} נשב רגע יחד בשקט. רציתי לספר לך משהו ממש מעניין על איך שהגוף והמוח שלך עובדים.`;
+          brainPart = `לכל ${childWord} יש מוח שעובד בצורה קצת אחרת — וזה מה שהופך כל אחד לשונה. לדרך המיוחדת שבה המוח שלך חושב, שומע ומרגיש קוראים <strong>אוטיזם</strong>. זה לא מחלה וזה לא משהו שצריך לתקן — זה פשוט המוח הנפלא שלך.`;
+          strengthsPart = strengths.length
+            ? `המוח שלך חזק בכל כך הרבה דברים — במיוחד ב${formatList(strengths)}.`
+            : `יש לך המון כוחות מיוחדים ודרכים נהדרות להסתכל על העולם.`;
+          challengesPart = challenges.length
+            ? `ולפעמים, אותו מוח רגיש גם עובד ממש קשה — למשל כשיש ${formatList(challenges)}. וזה ממש בסדר, ככה המוח שלך מספר לנו מה עמוס לו.`
+            : `לפעמים דברים מסוימים מרגישים חזקים או מעייפים יותר עבורך, וזה ממש בסדר.`;
+          supportsPart = supports.length
+            ? `עכשיו כשאנחנו מבינים איך המוח שלך עובד, אנחנו יודעים עוד יותר טוב איך לעזור לך להרגיש בנוח — למשל עם ${formatList(supports)}.`
+            : `תמיד נהיה כאן לעזור לך למצוא מקום רגוע וכל מה שיעזור לך להרגיש ${isF ? 'בטוחה' : 'בטוח'} וטוב.`;
+          closing = `אני אוהב/ת אותך בדיוק כמו ש${you}. עכשיו אפשר לשאול אותי מה שבא לך — ואפשר גם לחזור לשחק, ותמיד נמשיך לדבר על זה.`;
+        } else if (state.age === 'elementary') {
+          intro = `${callName}רציתי לשבת איתך לשיחה רגועה ולשתף אותך במשהו חשוב שעוזר לנו להבין אותך עוד יותר טוב.`;
+          brainPart = `לכל בן אדם יש מוח שמעבד מידע, חושים ורגשות בדרך שונה. כמו שיש אנשים עם צבע עיניים שונה או דרך למידה שונה, המוח שלך מחווט בצורה שנקראת <strong>אוטיזם</strong>. זה חלק ממי ש${you}, וזו שונות טבעית לגמרי.`;
+          strengthsPart = strengths.length
+            ? `הדרך שבה המוח שלך עובד נותנת לך כוחות אמיתיים, כמו ${formatList(strengths)}. אלה יכולות נהדרות שמאפיינות אותך.`
+            : `יש לך יכולות ייחודיות וכוחות בולטים שאנחנו רואים כל יום.`;
+          challengesPart = challenges.length
+            ? `במקביל, אותו מוח גורם לכך שדברים מסוימים דורשים ממך יותר אנרגיה — כמו ${formatList(challenges)}. זה לא בגלל שמשהו בך לא בסדר, אלא כי המוח שלך קולט ומעבד הכול אחרת.`
+            : `במקביל, יש מצבים יומיומיים שמעייפים או מציפים אותך יותר מאחרים — וזה מוסבר לגמרי על ידי אופן הפעולה של המוח.`;
+          supportsPart = supports.length
+            ? `החלק הכי טוב בזה ש${you} ${know} את זה הוא שאנחנו יכולים להתאים את הסביבה אליך כאן ועכשיו: בעזרת ${formatList(supports)}.`
+            : `עכשיו נוכל לחשוב יחד אילו התאמות קטנות בבית ובבית הספר יעשו לך הכי טוב.`;
+          closing = `${you} לא ${isF ? 'חייבת' : 'חייב'} לענות או להגיב עכשיו. אם יהיו לך מחשבות או שאלות מחר, בשבוע הבא או בכל זמן — הדלת שלי תמיד פתוחה.`;
+        } else {
+          intro = `${callName}חשוב לי לדבר איתך בגובה העיניים ובכנות על משהו משמעותי שמחבר הרבה חתיכות בפאזל של החוויה שלך.`;
+          brainPart = `אנחנו יודעים שהמוח שלך עובד בדפוס נוירולוגי שנקרא <strong>אוטיזם</strong> (שונות נוירולוגית). המשמעות היא שהאופן שבו ${you} ${feel} גירויים, ${isF ? 'מפרשת' : 'מפרש'} תקשורת ו${isF ? 'מעמיקה' : 'מעמיק'} מחשבה הוא ייחודי, מובנה וטבעי למי ש${you}.`;
+          strengthsPart = strengths.length
+            ? `בחלק החזק של החיווט הזה נמצאות היכולות שלך: ${formatList(strengths)}.`
+            : `החיווט הזה מביא איתו עומק מחשבתי, אותנטיות ויכולות מרשימות.`;
+          challengesPart = challenges.length
+            ? `בצד המאתגר יותר, זה מסביר למה מופיעים עומס או מאמץ כפול סביב ${formatList(challenges)}. זה לא חולשה באופי — זה פשוט מאמץ נוירולוגי אמיתי.`
+            : `בצד המאתגר, זה מסביר למה מצבים מסוימים מרוקנים לך אנרגיה או דורשים התאוששות.`;
+          supportsPart = supports.length
+            ? `מבחינתנו השותפות איתך היא הדבר הכי חשוב: חשוב שנתאים יחד את מה שעוזר לך — כמו ${formatList(supports)} — ושנחליט יחד את מי, אם בכלל, משתפים.`
+            : `המטרה היא ${isF ? 'שתרגישי' : 'שתרגיש'} בנוח לבקש התאמות ולהבין מה נותן לך חמצן, בקצב ובבחירה שלך.`;
+          closing = `${isF ? 'קחי' : 'קח'} את הזמן לעכל את זה. אין שום ציפייה ${isF ? 'שתרגישי' : 'שתרגיש'} עכשיו משהו מסוים — אני כאן לכל שיחה, שאלה או בירור ${isF ? 'שתרצי' : 'שתרצה'}, כשיתאים לך.`;
+        }
+
+        scriptOutput.innerHTML = `
+          <div class="script-block">
+            <span class="script-label">1. פתיחה רגועה ומוכרת</span>
+            <div>${esc(intro)}</div>
+          </div>
+          <div class="script-block">
+            <span class="script-label">2. מה זה אומר? (שונות נוירולוגית ושם)</span>
+            <div>${brainPart}</div>
+          </div>
+          <div class="script-block">
+            <span class="script-label">3. החוזקות והכוחות שלך</span>
+            <div>${esc(strengthsPart)}</div>
+          </div>
+          <div class="script-block">
+            <span class="script-label">4. ההתמודדויות שמאפיינות אותך</span>
+            <div>${esc(challengesPart)}</div>
+          </div>
+          <div class="script-block">
+            <span class="script-label">5. מה עוזר כאן ועכשיו</span>
+            <div>${esc(supportsPart)}</div>
+          </div>
+          <div class="script-block">
+            <span class="script-label">6. דלת פתוחה להמשך</span>
+            <div>${esc(closing)}</div>
+          </div>
+        `;
+      }
+
+      renderScript();
+
+      // Copy button
+      document.getElementById('copyScriptBtn').addEventListener('click', () => {
+        const text = Array.from(scriptOutput.querySelectorAll('.script-block'))
+          .map(block => {
+            const label = block.querySelector('.script-label').textContent;
+            const body = block.querySelector('div').textContent;
+            return `${label}:\n${body}`;
+          })
+          .join('\n\n');
+
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(() => {
+            copyFeedback.textContent = '✓ הטיוטה הועתקה ללוח! אפשר להדביק או לשמור בכל מקום.';
+            setTimeout(() => copyFeedback.textContent = '', 3500);
+          });
+        } else {
+          copyFeedback.textContent = 'ניתן לסמן ולהעתיק ישירות מתוך התיבה או להדפיס כ-PDF.';
+        }
+      });
+
+      // Print button
+      document.getElementById('printScriptBtn').addEventListener('click', () => {
+        window.print();
+      });
+
+      // Reset mapping
+      document.getElementById('resetMapBtn').addEventListener('click', () => {
+        nameInput.value = '';
+        state.name = '';
+        document.querySelectorAll('.trait-chip').forEach(chip => {
+          if (chip.dataset.custom === 'true') {
+            chip.remove();
+          } else {
+            chip.classList.remove('selected');
+          }
+        });
+        renderScript();
+        copyFeedback.textContent = 'הבחירות אופסו — בחרו את המאפיינים של הילד שלכם.';
+        setTimeout(() => copyFeedback.textContent = '', 3000);
+      });
+
+      // 5. Setting Checklist interaction
+      document.querySelectorAll('.check-item').forEach(item => {
+        function toggleCheck() {
+          const isChecked = item.classList.toggle('checked');
+          item.setAttribute('aria-checked', isChecked ? 'true' : 'false');
+          item.querySelector('.check-box').textContent = isChecked ? '✓' : '';
+        }
+        item.addEventListener('click', toggleCheck);
+        item.addEventListener('keydown', (e) => {
+          if (e.key === ' ' || e.key === 'Enter') {
+            e.preventDefault();
+            toggleCheck();
+          }
+        });
+      });
+
+      // 6. Age Tabs
+      const tabBtns = document.querySelectorAll('.tab-btn');
+      const tabPanels = document.querySelectorAll('.age-tab-panel');
+      tabBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          tabBtns.forEach(b => b.classList.remove('active'));
+          tabPanels.forEach(p => p.classList.remove('active'));
+          btn.classList.add('active');
+          document.getElementById(btn.dataset.agetab).classList.add('active');
+        });
+      });
+
+      // 7. Reactions Explorer
+      const reactionsData = {
+        silence: {
+          title: 'שתיקה, אדישות או חזרה מהירה לשגרה',
+          inside: 'אצל ילדים אוטיסטים רבים, עיבוד של מידע רגשי וזהותי לוקח זמן. המעבר למשחק מוכר אינו אומר שהילד לא שמע או שלא אכפת לו — זו הדרך של המוח לווסת עומס ולעכל את הדברים בשקט. לעיתים קרובות השאלות יצוצו יומיים או שבועיים אחר כך, דווקא באמבטיה או לפני השינה.',
+          say: '״זה בסדר גמור לחזור לשחק עכשיו. רק רציתי שתדע שאני כאן, ואם תיזכר בשאלה בעוד כמה ימים — אפשר לדבר על זה בכל רגע.״',
+          avoid: 'אל תמשכו אותו חזרה לכיסא ואל תנסו ״לוודא שהבין״ עם חידון שאלות. תנו למילים לשקוע בקצב שלו.'
+        },
+        anger: {
+          title: 'התנגדות, כעס או בריחה פיזית מהחדר',
+          inside: 'תגובת ״הילחם או ברח״ (Fight or Flight) היא תגובה שכיחה כשהמוח חווה מידע חדש כאיום, בהלה או עומס. לפעמים הילד מכיר את המילה ״אוטיסט״ כקללה מחצר בית הספר ומפחד שייפגע.',
+          say: '״אני רואה שזה מרגיז או מבהיל כרגע. אנחנו לא חייבים להמשיך לדבר עכשיו. אני אוהב/ת אותך, ואנחנו נעצור כאן ונחזור לזה רק כשתרגיש מוכן.״',
+          avoid: 'אל תתווכחו (״אבל הרופא אמר שכן!״) ואל תנסו לשכנע בכוח בזמן הסערה. קודם מווסתים — ורק אחר כך מדברים.'
+        },
+        meltdown: {
+          title: 'הצפה רגשית, בכי או התפרקות מאוחר יותר',
+          inside: 'לפעמים השיחה עצמה עוברת בשקט, ואז בערב או למחרת הילד חווה התפרצות או בכי שנראים ״בלי סיבה״. המוח עבד קשה כדי להכיל משמעות חדשה על עצמו, והסוללה הרגשית התרוקנה.',
+          say: 'נוכחות שקטה, חיבוק (אם נעים לילד) ומעט מילים: ״הכול בסדר, אני איתך. זה הרבה לעבד בבת אחת. אנחנו ביחד בזה.״',
+          avoid: 'אל תיבהלו ואל תחשבו ש״הרסתם״ או ש״לא היה צריך לספר״. הצפה היא דרך טבעית של הגוף לפרוק מתח בעיבוד חוויה משמעותית.'
+        },
+        relief: {
+          title: 'הקלה עמוקה ותחושת חיבור',
+          inside: 'מיוחד לילדים ומתבגרים שכבר הרגישו שמשהו שונה והאשימו את עצמם. הידיעה שיש לזה שם מסיר מעליהם עול כבד: ״אז אני לא טיפש ולא עצלן — פשוט המוח שלי עובד אחרת״.',
+          say: '״כל כך משמח לשמוע שזה עושה סדר. המוח שלך תמיד היה נהדר, ועכשיו יש לנו גם שם שעוזר לנו לבקש את מה שמתאים לך.״',
+          avoid: 'אל תציפו מיד בעודף מידע תיאורטי מתוך התלהבות. השאירו טעם טוב וסקרנות פתוחה להמשך.'
+        },
+        concrete: {
+          title: 'שאלות ישירות, קונקרטיות או מפתיעות',
+          inside: 'ילדים אוטיסטים שואלים לעיתים שאלות מציאותיות מאוד: ״האם זה מדבק?״, ״אפשר לקחת תרופה?״, ״אח שלי גם?״, ״המורה יודעת?״. אלה שאלות של ניסיון להבין את הכללים החדשים.',
+          say: 'ענו בקצרה, בכנות פשוטה ובדיוק על מה שנשאל: ״לא, זה לא מדבק ולא מחלה — נולדים עם מוח כזה. זה לא עובר כי זה חלק ממך, אבל כל הזמן לומדים עוד כלים.״',
+          avoid: 'אל תיתנו נאום ארוך מעבר למה שהילד שאל, ואל תפחדו להגיד ״שאלה מצוינת, בוא נברר יחד״ אם אין לכם תשובה מיידית.'
+        },
+        shame: {
+          title: 'חשש מסטיגמה, בושה או דחייה חברתית',
+          inside: 'בגיל יסודי ובעיקר בהתבגרות, הצורך להשתייך חזק מאוד. הילד עלול לפחד שיצחקו עליו או שיסתכלו עליו ברחמים אם יידעו.',
+          say: '״לגמרי מובן למה חשוב לך להיות כמו כולם ולהרגיש שייך. האבחנה היא שלך, ואתה שותף להחלטה למי לספר ומתי. יחד נכיר גם אנשים מדהימים ומצליחים שחושבים בצורה אוטיסטית.״',
+          avoid: 'אל תספרו לאנשים בסביבה של הילד בלי לשתף אותו ולתאם איתו בגיל ההתבגרות, ואל תבטלו את הפחד שלו ב״שטויות, מה אכפת לך״.'
+        }
+      };
+
+      const reactionBtns = document.querySelectorAll('.reaction-btn');
+      const reactTitle = document.getElementById('reactTitle');
+      const reactInside = document.getElementById('reactInside');
+      const reactSay = document.getElementById('reactSay');
+      const reactAvoid = document.getElementById('reactAvoid');
+
+      reactionBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          reactionBtns.forEach(b => {
+            b.classList.remove('active');
+            b.setAttribute('aria-selected', 'false');
+          });
+          btn.classList.add('active');
+          btn.setAttribute('aria-selected', 'true');
+          const d = reactionsData[btn.dataset.reaction];
+          reactTitle.textContent = d.title;
+          reactInside.textContent = d.inside;
+          reactSay.textContent = d.say;
+          reactAvoid.textContent = d.avoid;
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
